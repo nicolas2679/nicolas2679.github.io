@@ -1,3 +1,36 @@
+@font-face {
+  font-family: mainFont;
+  src: url(fonts/lmroman12-regular.otf);
+  font-weight: normal;
+}
+@font-face {
+  font-family: mainFont;
+  src: url(fonts/lmroman12-bold.otf);
+  font-weight: bold;
+}
+p {
+  font-family: mainFont;
+}
+body {
+  background-color: #FEFDFB;
+}
 .top {
-    background-color: #ee5555;
+  max-width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: mainFont;
+  font-weight: bold;
+}
+.navbar {
+  max-width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: mainFont;
+  font-weight: bold;
+}
+.text {
+  max-width: 70%;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-family: mainFont;
 }
