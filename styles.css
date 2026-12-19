@@ -20,6 +20,7 @@ body {
   margin-right: auto;
   font-family: mainFont;
   font-weight: bold;
+  padding: 1%
 }
 .navbar {
   max-width: fit-content;
@@ -27,10 +28,26 @@ body {
   margin-right: auto;
   font-family: mainFont;
   font-weight: bold;
+  padding: 1%
 }
 .text {
   max-width: 70%;
   margin-left: 20%;
   margin-right: 20%;
   font-family: mainFont;
+  padding: 0.2%;
+}
+form input,
+form textarea,
+form button {
+  display: block;
+  width: 40vw;
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: mainFont;
+  font-size: inherit;
+}
+form textarea {
+  height: 30vh;
 }
